@@ -1,0 +1,6 @@
+@use '../utilities/variables' as *;
+
+a {
+    text-decoration: none;
+    color: $color-texto;
+}
